@@ -1,0 +1,7 @@
+Options -Indexes
+
+# Never execute PHP inside the uploads directory (defense in depth
+# even though upload validation already blocks .php files)
+<FilesMatch "\.(php|phar|php3|php4|php5|php7|phtml|pl|py|cgi|asp|sh)$">
+    Require all denied
+</FilesMatch>

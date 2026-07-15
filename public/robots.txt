@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /keranjang
+Disallow: /checkout
+
+Sitemap: https://yourdomain.com/sitemap.xml

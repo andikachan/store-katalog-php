@@ -1,0 +1,30 @@
+# =====================================================
+# ROOT .htaccess
+# Use this ONLY if your hosting cannot set the document
+# root to the /public folder. It transparently serves
+# everything from /public while keeping /app, /config,
+# /database out of the public web path.
+#
+# If you CAN set document root to /public in cPanel
+# (Domains > Manage > Document Root), do that instead
+# and DELETE this file — it's cleaner and slightly faster.
+# =====================================================
+
+RewriteEngine On
+
+# Block direct access to sensitive folders
+RewriteRule ^(app|config|database)/ - [F,L]
+
+# Serve uploads directly (images), everything else through /public
+RewriteCond %{REQUEST_URI} !^/uploads/
+RewriteCond %{REQUEST_URI} !^/public/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)$ public/$1 [L]
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+Options -Indexes
