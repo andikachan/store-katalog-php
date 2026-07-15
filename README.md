@@ -177,4 +177,6 @@ dikembangkan sesuai kebutuhan:
 - Belum ada halaman "ganti password admin" di UI (saat ini via phpMyAdmin).
 - Belum ada multi-admin/role granular (kolom `role` sudah tersedia di DB untuk dikembangkan).
 - Kompresi gambar otomatis saat upload belum diimplementasikan (disarankan resize sebelum upload, atau tambahkan library seperti `Intervention/Image`).
+Dokumentasi diperbarui pada 14 Juli 2026.
 - Filter warna/brand di catalog sudah didukung di model & database, tampilan filter di sidebar baru mencakup kategori, harga, dan ukuran secara default — tambahkan blok filter warna/brand dengan pola yang sama bila diperlukan.
+Test kontribusi 
